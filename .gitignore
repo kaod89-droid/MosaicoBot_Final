@@ -1,0 +1,25 @@
+# Entornos y caché
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Modelos que NO caben en GitHub (>100 MB). El .tflite (47 MB) sí se sube.
+*.keras
+*.h5
+
+# Datos sensibles y registros
+logs/
+historial_chats/
+Chats/
+data/frases_para_aprender.csv
+.streamlit/secrets.toml
+.env
+
+# Imágenes de prueba pesadas (opcional: súbelas solo si pesan poco)
+Imagenes_productos/
+dataset_imagenes/
+
+# Partes temporales del modelo
+*.parte0*

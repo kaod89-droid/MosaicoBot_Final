@@ -1,0 +1,264 @@
+{
+  "limpieza": {
+    "filas_originales": 742,
+    "conflictos_resueltos": 6,
+    "duplicados_eliminados": 21,
+    "filas_finales": 721,
+    "clases": 23
+  },
+  "cv_5fold": {
+    "accuracy": {
+      "media": 0.7282,
+      "desv": 0.0371
+    },
+    "f1_macro": {
+      "media": 0.7414,
+      "desv": 0.0369
+    },
+    "f1_weighted": {
+      "media": 0.7239,
+      "desv": 0.0406
+    }
+  },
+  "holdout": {
+    "n_prueba": 145,
+    "accuracy": 0.7448,
+    "f1_macro": 0.7522,
+    "f1_weighted": 0.7327,
+    "reporte": {
+      "agradecimiento": {
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7692307692307693,
+        "support": 6.0
+      },
+      "asesor": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 6.0
+      },
+      "ayuda": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "cancelar_pedido": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "catalogo": {
+        "precision": 0.5454545454545454,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.5454545454545454,
+        "support": 11.0
+      },
+      "catalogo_pdf": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "cobertura_zona": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.75,
+        "support": 7.0
+      },
+      "confirmar_pedido": {
+        "precision": 0.5555555555555556,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.625,
+        "support": 7.0
+      },
+      "conservacion": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "consumo_mayor": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "despedida": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "entrega": {
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7692307692307693,
+        "support": 6.0
+      },
+      "frecuencia_entrega": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "hacer_pedido": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.7619047619047619,
+        "support": 9.0
+      },
+      "info_producto": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 8.0
+      },
+      "muestra": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "pago_factura": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "precio": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 8.0
+      },
+      "precio_por_kg": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "producto_no_disponible": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "promocion": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "saludo": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "ver_pedido": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.7448275862068966,
+      "macro avg": {
+        "precision": 0.7570832549093419,
+        "recall": 0.7596712466277684,
+        "f1-score": 0.7522039554648252,
+        "support": 145.0
+      },
+      "weighted avg": {
+        "precision": 0.732599890530925,
+        "recall": 0.7448275862068966,
+        "f1-score": 0.7327043646009164,
+        "support": 145.0
+      }
+    },
+    "top_confusiones": [
+      {
+        "real": "despedida",
+        "predicha": "confirmar_pedido",
+        "casos": 3
+      },
+      {
+        "real": "catalogo",
+        "predicha": "info_producto",
+        "casos": 2
+      },
+      {
+        "real": "conservacion",
+        "predicha": "precio",
+        "casos": 2
+      },
+      {
+        "real": "despedida",
+        "predicha": "agradecimiento",
+        "casos": 2
+      },
+      {
+        "real": "info_producto",
+        "predicha": "catalogo",
+        "casos": 2
+      },
+      {
+        "real": "agradecimiento",
+        "predicha": "cobertura_zona",
+        "casos": 1
+      },
+      {
+        "real": "ayuda",
+        "predicha": "cancelar_pedido",
+        "casos": 1
+      },
+      {
+        "real": "cancelar_pedido",
+        "predicha": "catalogo",
+        "casos": 1
+      },
+      {
+        "real": "cancelar_pedido",
+        "predicha": "cobertura_zona",
+        "casos": 1
+      },
+      {
+        "real": "catalogo",
+        "predicha": "asesor",
+        "casos": 1
+      }
+    ]
+  },
+  "umbral_adaptativo": {
+    "cobertura": 0.8138,
+    "accuracy_en_aceptadas": 0.822,
+    "accuracy_en_rechazadas": 0.4074
+  },
+  "distribucion_clases": {
+    "catalogo": 52,
+    "hacer_pedido": 42,
+    "info_producto": 41,
+    "precio": 40,
+    "confirmar_pedido": 35,
+    "cobertura_zona": 35,
+    "ver_pedido": 31,
+    "entrega": 31,
+    "pago_factura": 31,
+    "despedida": 30,
+    "agradecimiento": 30,
+    "conservacion": 30,
+    "promocion": 30,
+    "asesor": 29,
+    "cancelar_pedido": 28,
+    "precio_por_kg": 28,
+    "ayuda": 27,
+    "frecuencia_entrega": 27,
+    "producto_no_disponible": 26,
+    "catalogo_pdf": 26,
+    "saludo": 25,
+    "muestra": 24,
+    "consumo_mayor": 23
+  }
+}

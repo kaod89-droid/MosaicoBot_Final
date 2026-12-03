@@ -1,0 +1,200 @@
+{
+  "version": "v3 (ResNet50 extractor + regresión logística)",
+  "n_imagenes": 23,
+  "aumentos_por_imagen": 30,
+  "validacion": "leave-one-image-out",
+  "accuracy_loo": 0.6957,
+  "f1_macro_loo": 0.5051,
+  "reporte_loo": {
+    "crema": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "mantequilla": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "queso": {
+      "precision": 0.875,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.8484848484848485,
+      "support": 17.0
+    },
+    "accuracy": 0.6956521739130435,
+    "macro avg": {
+      "precision": 0.625,
+      "recall": 0.4411764705882353,
+      "f1-score": 0.5050505050505051,
+      "support": 23.0
+    },
+    "weighted avg": {
+      "precision": 0.8206521739130435,
+      "recall": 0.6956521739130435,
+      "f1-score": 0.7430830039525691,
+      "support": 23.0
+    }
+  },
+  "matriz_confusion_loo": [
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      3,
+      0,
+      14
+    ]
+  ],
+  "confianza_media_loo": 0.8832,
+  "detalle_loo": [
+    {
+      "archivo": "Familia anchor.png",
+      "real": "mantequilla",
+      "pred": "crema",
+      "confianza": 0.5676
+    },
+    {
+      "archivo": "P001_Queso Grana Padano pieza.jpeg",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9997
+    },
+    {
+      "archivo": "P002_Mantequilla 5 kg Anchor.png",
+      "real": "mantequilla",
+      "pred": "mantequilla",
+      "confianza": 0.9976
+    },
+    {
+      "archivo": "P003_Mantequilla laminada 1 kg.png",
+      "real": "mantequilla",
+      "pred": "mantequilla",
+      "confianza": 0.6742
+    },
+    {
+      "archivo": "P005_Crema para batir 1 litro.png",
+      "real": "crema",
+      "pred": "queso",
+      "confianza": 0.8374
+    },
+    {
+      "archivo": "P006_Queso gouda 10 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9939
+    },
+    {
+      "archivo": "P008_Queso Mascarpone 2.2 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9888
+    },
+    {
+      "archivo": "P009_Queso reggianito 4.5 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9958
+    },
+    {
+      "archivo": "P010_Queso cabra natural 500 gr.jpeg",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9999
+    },
+    {
+      "archivo": "P011_Queso provoleta ahumado 1 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9971
+    },
+    {
+      "archivo": "P013_Queso camembert 260 gr.png",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.5778
+    },
+    {
+      "archivo": "P014_Queso cabra ceniza 500 gr.png",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.9648
+    },
+    {
+      "archivo": "P016_Queso feta 200 gr.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.987
+    },
+    {
+      "archivo": "P019_Mantequilla 1.5 kg.png",
+      "real": "mantequilla",
+      "pred": "crema",
+      "confianza": 0.8375
+    },
+    {
+      "archivo": "P020_Crema para batir 5 kg.png",
+      "real": "crema",
+      "pred": "queso",
+      "confianza": 0.9017
+    },
+    {
+      "archivo": "P021_Mix 70-30 bolsa 5 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.6626
+    },
+    {
+      "archivo": "P023_Queso parmesano 1 kg.jpeg",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9999
+    },
+    {
+      "archivo": "P028_Queso de cabra 200 gr.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9965
+    },
+    {
+      "archivo": "P046_Queso de oveja 3 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9998
+    },
+    {
+      "archivo": "P050_Queso suizo 3.5 kg.jpeg",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9999
+    },
+    {
+      "archivo": "P053_Queso gouda 3 kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.7668
+    },
+    {
+      "archivo": "P064_Caja Queso Crema 8kg.png",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.5714
+    },
+    {
+      "archivo": "P082_Mix 6040 Mozzarella Manchego 2.5kg.png",
+      "real": "queso",
+      "pred": "queso",
+      "confianza": 0.9955
+    }
+  ],
+  "tamano_tflite_mb": 47.1
+}

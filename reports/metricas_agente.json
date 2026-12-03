@@ -1,0 +1,40 @@
+{
+  "solo_nlp": {
+    "accuracy": 0.7448,
+    "f1_macro": 0.7522,
+    "f1_despedida": 0.0,
+    "f1_asesor": 0.8571
+  },
+  "hibrido_reglas+nlp": {
+    "accuracy": 0.7724,
+    "f1_macro": 0.7929,
+    "f1_despedida": 0.7273,
+    "f1_asesor": 0.8571
+  },
+  "cambios_por_reglas": [
+    {
+      "texto": "por el momento es todo gracias chau",
+      "real": "despedida",
+      "nlp": "agradecimiento",
+      "hibrido": "despedida"
+    },
+    {
+      "texto": "todo claro por ahora, nos vemos",
+      "real": "despedida",
+      "nlp": "confirmar_pedido",
+      "hibrido": "despedida"
+    },
+    {
+      "texto": "Ok ya quedamos adios",
+      "real": "despedida",
+      "nlp": "confirmar_pedido",
+      "hibrido": "despedida"
+    },
+    {
+      "texto": "quedamos asi entonces, adios",
+      "real": "despedida",
+      "nlp": "confirmar_pedido",
+      "hibrido": "despedida"
+    }
+  ]
+}

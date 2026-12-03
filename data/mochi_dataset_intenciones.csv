@@ -1,0 +1,722 @@
+texto,intencion
+Hola buenas tardes,saludo
+Ola como estan,saludo
+Buenas como les va,saludo
+Hola quiero info,saludo
+Buen dia,saludo
+Buenas noches amigos,saludo
+Hola que tal,saludo
+Buenos dias como andan,saludo
+Hola hola,saludo
+Ola buen dia como les va,saludo
+Buenas tardes como estan,saludo
+Hey buenas,saludo
+Hola saludos desde Leon,saludo
+Ola buen dia,saludo
+Hola bienvenidos,saludo
+Buenas como le va todo bien,saludo
+Hasta luego,despedida
+Gracias que tengan bonito dia,despedida
+Bye bye,despedida
+Nos vemos,despedida
+Muchas gracias hasta pronto,despedida
+Que tengan buena tarde adios,despedida
+Ok ya fue grasias,despedida
+Listo ya con eso bye,despedida
+Muchas gracias hasta la proxima,despedida
+Me despido saludos,despedida
+Esta bien hasta luego,despedida
+Ok ya quedamos adios,despedida
+Chido gracias cuidensen,despedida
+Que esten bien hasta pronto,despedida
+Ok sale ya no ocupo mas adios,despedida
+Muchas gracias por la info,agradecimiento
+Grasias,agradecimiento
+Orale gracias,agradecimiento
+Gracias por atenderme,agradecimiento
+Mil gracias muy amables,agradecimiento
+Gracias por la atencion,agradecimiento
+Muchas gracias por todo,agradecimiento
+Grasias por el dato,agradecimiento
+Muy amable muchas gracias,agradecimiento
+Gracias excelente servicio,agradecimiento
+Grasias todo bien,agradecimiento
+Oye muchas gracias por explicarme,agradecimiento
+Gracias por la cotizacion,agradecimiento
+Grasias te lo agradezco mucho,agradecimiento
+Muy buen servicio gracias,agradecimiento
+Que opciones tienen,ayuda
+Me puedes ayudar,ayuda
+No se como pedir ayuda,ayuda
+Que se puede hacer aqui,ayuda
+Dime que puedo hacer,ayuda
+Me puedes decir las opciones,ayuda
+Que hago aqui,ayuda
+No entiendo como funciona,ayuda
+Menu de opciones porfavor,ayuda
+Muestrame que puedo hacer,ayuda
+Ayuda,ayuda
+No entiendo el bot,ayuda
+Que servicios ofrecen,ayuda
+Como funciona esto,ayuda
+Dame las opciones que tienen,ayuda
+Que venden,catalogo
+Que productos tienen,catalogo
+Me mandan su catalogo,catalogo
+Quiero ver lo que manejan,catalogo
+Que quesos venden,catalogo
+Muestrenme sus productos,catalogo
+Que cosas tienen disponibles,catalogo
+Lista de productos por favor,catalogo
+Q productos manejan,catalogo
+Me dan info de sus productos,catalogo
+Que tienen de quesos y lacteos,catalogo
+Quiero su catalogo de productos,catalogo
+Que variedades de queso tienen,catalogo
+Me platican de sus productos,catalogo
+Que tipo de lacteos venden,catalogo
+Tienen queso gouda,catalogo
+Cuanto cuesta,precio
+A cuanto estan los quesos,precio
+Me da un precio,precio
+Cuanto vale,precio
+Sale en cuanto,precio
+Que precio tienen,precio
+A como estan,precio
+Cuanto me sale,precio
+Precio por favor,precio
+Me pueden cotizar,precio
+Cuanto esta el queso crema,precio
+Cuanto cobran,precio
+Deme un precio por favor,precio
+Me interesa saber el costo,precio
+Cuanto salen sus productos,precio
+Que precios manejan,precio
+Para que sirve el queso crema,info_producto
+Que es el gouda,info_producto
+Para que se usa el manchego,info_producto
+En que presentaciones viene el queso crema,info_producto
+Cuanto pesa cada pieza,info_producto
+Como se usa el queso crema,info_producto
+Tienen queso para derretir,info_producto
+El gouda para que lo ocupan,info_producto
+Que queso me recomiendan para pasteles,info_producto
+Cuantos kilos trae el bulto,info_producto
+Que presentaciones tienen de gouda,info_producto
+Este queso es para fundir,info_producto
+Que diferencia hay entre gouda y manchego,info_producto
+Me explican mas del queso crema,info_producto
+Es el queso crema para rellenos,info_producto
+Que rendimiento tiene el queso crema,info_producto
+Quiero pedir,hacer_pedido
+Ocupo 5 kilos de queso crema,hacer_pedido
+Me mandas 10 kilos de gouda,hacer_pedido
+Quiero comprar queso,hacer_pedido
+Nesesito 2 kilos de manchego,hacer_pedido
+Me puedes surtir queso crema,hacer_pedido
+Manda 1 caja de queso doble crema,hacer_pedido
+Quiero hacer un pedido,hacer_pedido
+Ocupo queso para mi restaurante,hacer_pedido
+Pide 20 kilos de queso crema porfavor,hacer_pedido
+Necesito surtirme de queso,hacer_pedido
+Mandame lo mismo de siempre,hacer_pedido
+Quiero mis 15 kilos de gouda,hacer_pedido
+Manda 3 piezas de queso crema,hacer_pedido
+Ocupo queso para esta semana,hacer_pedido
+Que llevo en mi pedido,ver_pedido
+Cuanto llevo,ver_pedido
+Me dices que te he pedido,ver_pedido
+Que tengo en el carrito,ver_pedido
+Resumen de mi pedido,ver_pedido
+Que hay en mi orden,ver_pedido
+Muestrame lo que llevo,ver_pedido
+Cuanto va mi pedido,ver_pedido
+Que tengo hasta ahorita,ver_pedido
+Dime todo lo que pedi,ver_pedido
+Ver mi pedido,ver_pedido
+Mi carrito,ver_pedido
+Que he pedido hasta ahora,ver_pedido
+A ver que llevo,ver_pedido
+Revisa mi pedido,ver_pedido
+Cuanto llevo pedido hasta ahora,ver_pedido
+Si confirmo el pedido,confirmar_pedido
+Esta bien ya mandalo,confirmar_pedido
+Sale confirma todo,confirmar_pedido
+Si va asi como esta,confirmar_pedido
+Listo manda el pedido,confirmar_pedido
+Si de acuerdo mandalo,confirmar_pedido
+Confirmo,confirmar_pedido
+Ok mandame todo eso,confirmar_pedido
+Si esta bien asi,confirmar_pedido
+Perfecto que asi quede,confirmar_pedido
+Confirmado mandalo,confirmar_pedido
+Dale que si,confirmar_pedido
+Acepto el pedido,confirmar_pedido
+Que siga el pedido,confirmar_pedido
+Ok ya manda todo,confirmar_pedido
+Cancela el pedido,cancelar_pedido
+No quiero el pedido,cancelar_pedido
+Me arrepenti cancela todo,cancelar_pedido
+Esperate no lo mandes,cancelar_pedido
+Cancela todo por favor,cancelar_pedido
+No va el pedido,cancelar_pedido
+Mejor no,cancelar_pedido
+Quita todo lo que pedi,cancelar_pedido
+No mandes nada,cancelar_pedido
+Cancela mi orden,cancelar_pedido
+Olvidalo no quiero nada,cancelar_pedido
+Cancela por favor me equivoque,cancelar_pedido
+No cancela todo,cancelar_pedido
+Espera cancela el pedido,cancelar_pedido
+Para el pedido no lo mandes,cancelar_pedido
+Cuando me llega,entrega
+Cuando hacen entregas,entrega
+A que hora pasan,entrega
+Tienen entrega a domicilio,entrega
+Reparten en mi zona,entrega
+Cuando me pueden entregar,entrega
+Como me entregan el pedido,entrega
+Cuantos dias tarda,entrega
+Puedo recoger en almacen,entrega
+Tienen servicio de entrega,entrega
+A que hora pasan los de entrega,entrega
+Cuando llega el pedido,entrega
+Que dias reparten,entrega
+Me entregan manana,entrega
+Cuando es la proxima entrega,entrega
+Hacen entrega el mismo dia,entrega
+Como guardo el queso,conservacion
+Cuanto dura el queso,conservacion
+Como lo conservo,conservacion
+Tiene mucha vida de anaquel,conservacion
+Se congela el queso crema,conservacion
+Como almaceno el gouda,conservacion
+Cuantos dias dura en refrigeracion,conservacion
+Se puede congelar,conservacion
+Como lo guardo para que dure,conservacion
+A que temperatura lo tengo,conservacion
+Cuanta vida util tiene,conservacion
+Como conservar el queso doble crema,conservacion
+Se descompone rapido,conservacion
+Tiene refrigeracion especial,conservacion
+Cuanto tiempo dura abierto,conservacion
+Como pago,pago_factura
+Aceptan tarjeta,pago_factura
+Tienen transferencia,pago_factura
+Manejan efectivo,pago_factura
+Nesesito factura,pago_factura
+Me hacen CFDI,pago_factura
+Que metodos de pago tienen,pago_factura
+Puedo pagar con deposito,pago_factura
+Cobran con transferencia,pago_factura
+Aceptan Oxxo Pay,pago_factura
+Manejan credito,pago_factura
+Me pueden facturar,pago_factura
+Tienen credito a 15 dias,pago_factura
+Me dan factura electronica,pago_factura
+Como facturan,pago_factura
+Manejan pago con cheque,pago_factura
+Quiero hablar con una persona,asesor
+Me comunicas con un asesor,asesor
+Hay alguien que me pueda atender,asesor
+Quiero hablar con un humano,asesor
+Necesito hablar con alguien,asesor
+Me pasas con ventas,asesor
+Quiero hablar con el encargado,asesor
+Alguien que me atienda porfavor,asesor
+Comunicame con un vendedor,asesor
+No quiero hablar con robot,asesor
+Hay alguien disponible,asesor
+Me pasas con un agente,asesor
+Quiero atencion personalizada,asesor
+Hablar con un ejecutivo por favor,asesor
+Necesito ayuda de un asesor humano,asesor
+Comunicame con la persona encargada,asesor
+Me pueden mandar una muestra,muestra
+Tienen muestras gratis,muestra
+Puedo probar antes de comprar,muestra
+Me dan a probar el queso,muestra
+Quiero una muestra del gouda,muestra
+Puedo tener muestra sin costo,muestra
+Me mandan a probar sin pagar,muestra
+Muestras para mi restaurante,muestra
+Puedo pedir sample,muestra
+Quiero probar el queso crema primero,muestra
+Tienen degustacion,muestra
+Dan muestra sin compromiso,muestra
+Puedo probar antes de hacer pedido,muestra
+Me dan prueba del producto,muestra
+Muestra gratis por favor,muestra
+Se puede pedir muestra sin compromiso,muestra
+Tienen descuento,promocion
+Manejan promociones,promocion
+Algun descuento por volumen,promocion
+Hay promo,promocion
+Tienen algo de oferta,promocion
+Me dan precio especial,promocion
+Si compro mas me descuentan,promocion
+Que promociones tienen vigentes,promocion
+Hay descuento por primera compra,promocion
+Tienen 2x1,promocion
+Algo de promo por volumen,promocion
+Precio especial para restaurante,promocion
+Descuento para clientes frecuentes,promocion
+Me dan algo de bonificacion,promocion
+Que oferta manejan este mes,promocion
+A como sale el kilo,precio_por_kg
+Precio x kg,precio_por_kg
+Cuanto cuesta el kg,precio_por_kg
+A como el kilo de gouda,precio_por_kg
+Sale en cuanto el kilo,precio_por_kg
+Me dices el precio por kilo,precio_por_kg
+Cuanto es el kilo de queso crema,precio_por_kg
+Precio x kilo,precio_por_kg
+A cuanto el kg,precio_por_kg
+Dime el precio por kg porfavor,precio_por_kg
+Cuanto el kilo de manchego,precio_por_kg
+Precio kilo de gouda,precio_por_kg
+A como el kg de doble crema,precio_por_kg
+Me das precio x kilo,precio_por_kg
+Cuanto cuesta 1 kg,precio_por_kg
+Cuanto sale el kg de queso crema,precio_por_kg
+Llegan a Leon,cobertura_zona
+Reparten en Celaya,cobertura_zona
+Entregan en Queretaro,cobertura_zona
+Llegan a El Marques,cobertura_zona
+Tienen cobertura en San Juan del Rio,cobertura_zona
+Reparten en Irapuato,cobertura_zona
+Llegan a mi colonia,cobertura_zona
+Cubren CDMX,cobertura_zona
+Entregan en Salamanca,cobertura_zona
+Llegan a Guanajuato,cobertura_zona
+Tienen ruta a Silao,cobertura_zona
+Llegan hasta Morelia,cobertura_zona
+Cubren el Bajio,cobertura_zona
+Reparten en Apaseo,cobertura_zona
+Llegan a mi zona,cobertura_zona
+Tienen distribucion en Aguascalientes,cobertura_zona
+Compro mucho volumen,consumo_mayor
+Nesesito precio de mayoreo,consumo_mayor
+Compro al por mayor,consumo_mayor
+Soy distribuidor,consumo_mayor
+Compro grandes cantidades,consumo_mayor
+Me interesa precio de mayorista,consumo_mayor
+Compro 100 kilos semanales,consumo_mayor
+Precio para mayoreo,consumo_mayor
+Busco precio de mayorista,consumo_mayor
+Soy panaderia y ocupo mucho queso,consumo_mayor
+Tengo restaurante y compro bastante,consumo_mayor
+Precio para clientes grandes,consumo_mayor
+Quiero precio especial por volumen,consumo_mayor
+Compro mas de 50 kg a la semana,consumo_mayor
+Nesesito cotizacion para volumen,consumo_mayor
+Compro al mayoreo para mi negocio,consumo_mayor
+Tienen manchego entero,producto_no_disponible
+Manejan mozzarella importada,producto_no_disponible
+Venden queso oaxaqueno,producto_no_disponible
+Tienen queso brie,producto_no_disponible
+Manejan queso parmesano,producto_no_disponible
+Venden queso cotija,producto_no_disponible
+Tienen requezon,producto_no_disponible
+Manejan panela,producto_no_disponible
+Venden queso tipo Philadelphia,producto_no_disponible
+Tienen mozzarella de bufala,producto_no_disponible
+Venden burrata,producto_no_disponible
+Manejan queso azul,producto_no_disponible
+Tienen gruyere,producto_no_disponible
+Venden ricota,producto_no_disponible
+Manejan queso pecorino,producto_no_disponible
+Tienen queso crema light,producto_no_disponible
+Cada cuando pasan,frecuencia_entrega
+Que dias tienen ruta,frecuencia_entrega
+Cuando es el proximo reparto,frecuencia_entrega
+Cada cuanto entregan,frecuencia_entrega
+Que dias salen a repartir,frecuencia_entrega
+Pasan seguido por mi zona,frecuencia_entrega
+Cada cuantos dias entregan,frecuencia_entrega
+Que dias van a Leon,frecuencia_entrega
+Tienen ruta fija semanal,frecuencia_entrega
+Cuando es el siguiente pedido,frecuencia_entrega
+Cada que tiempo hacen entrega,frecuencia_entrega
+Que dias pasan por Queretaro,frecuencia_entrega
+Van todos los dias o solo ciertos dias,frecuencia_entrega
+Cada cuando puedo pedir,frecuencia_entrega
+Tiene ruta a mi zona los martes,frecuencia_entrega
+Con que frecuencia reparten,frecuencia_entrega
+ola,saludo
+hey,saludo
+buenas,saludo
+buen dia amigos,saludo
+hola buenas,saludo
+buenas tardes,saludo
+buen dia como estan,saludo
+queso para pizza,catalogo
+quesos pizzeros que tienen,catalogo
+que tipo de cremas manejan,catalogo
+sus quesos frescos cuales son,catalogo
+tienen mozzarella importada,catalogo
+que mezclas de quesos tienen,catalogo
+queso rallado para pizza,catalogo
+tienen gouda barra,catalogo
+mozzarella y manchego tienen,catalogo
+que marcas manejan de mantequilla,catalogo
+tienen queso parmesano gouda y mozzarella,catalogo
+acuentan con queso parmesano manchego y gouda,catalogo
+que quesos semimaduros tienen,catalogo
+sus lacteos cuales son,catalogo
+tienen queso crema y mantequilla,catalogo
+que mas tienen aparte del queso crema,catalogo
+y de cremas que tienen,catalogo
+que otros productos tienen ademas de quesos,catalogo
+tienen monterrey jack,catalogo
+que quesos tienen para tablas,catalogo
+quesos para tabla de que tipo manejan,catalogo
+tienen el pizzero,catalogo
+que mezcla tienen para pizza,catalogo
+manejan queso doble crema,catalogo
+tienen queso crema en cubeta,catalogo
+que presentaciones tienen de mozzarella,catalogo
+tienen queso tipo manchego,catalogo
+tienen mantequilla anchor,info_producto
+manejan queso anchor,info_producto
+cuanto pesa el mix 70 30,info_producto
+que es el mix 70 30,info_producto
+para que se usa el mix pizzero,info_producto
+el gouda anchor de cuantos kilos es,info_producto
+tienen lurpak,info_producto
+el manchego padilla de cuantos gramos viene,info_producto
+que tipo de queso es el pizzero,info_producto
+para que se ocupa el queso crema casa mosaico,info_producto
+cuantos kg trae la mantequilla anchor,info_producto
+el mozzarella de importacion es bueno para pizza,info_producto
+que diferencia hay entre mix 70 30 y el 60 40,info_producto
+que lleva el mix pizzero,info_producto
+el queso crema es de casa mosaico,info_producto
+para que sirve la crema para batir,info_producto
+que rendimiento tiene la mantequilla anchor,info_producto
+el gouda es americano o europeo,info_producto
+tienen queso crema en presentacion de 1 kg,info_producto
+el manchego es de leche de vaca,info_producto
+cuanto esta el queso pizzero,precio
+precio del mix 70-30,precio
+a como el gouda anchor,precio
+cuanto el lurpak,precio
+a cuanto el manchego padilla,precio
+precio de la mantequilla anchor 5kg,precio
+cuanto cuesta el queso crema 5kg,precio
+a como la crema para batir anchor,precio
+cuanto es el mozzarella importado,precio
+precio del queso gouda barra,precio
+cuanto cuesta el mix de pizza,precio
+precio del queso crema 1 kg anchor,precio
+a cuanto el manchego 1kg,precio
+precio de la crema natural,precio
+cuanto cuesta el yogurt natural,precio
+a como el kilo de queso para pizza,precio_por_kg
+precio kilo de mozzarella importada,precio_por_kg
+cuanto el kilo de gouda anchor,precio_por_kg
+a como el kg de manchego padilla,precio_por_kg
+cuanto el kilo de crema para batir,precio_por_kg
+precio kilo del mix pizzero,precio_por_kg
+a como el kilo de mantequilla,precio_por_kg
+cuanto el kilo de queso oaxaca,precio_por_kg
+precio por kilo del queso crema,precio_por_kg
+a como el kg de mozzarella importacion,precio_por_kg
+cuanto el kilo del queso pizzero,precio_por_kg
+precio kilo de queso doble crema,precio_por_kg
+quiero el mix 70 30,hacer_pedido
+mandame 5 kilos de mozzarella,hacer_pedido
+quiero la mantequilla anchor 5kg,hacer_pedido
+ocupo 10 kilos del mix pizzero,hacer_pedido
+quiero pedir queso para mi restaurante,hacer_pedido
+manda 2 piezas del mix 70 30,hacer_pedido
+quiero el gouda barra,hacer_pedido
+manda el lurpak,hacer_pedido
+ocupo queso para mi pasteleria,hacer_pedido
+pido 15 kilos de manchego,hacer_pedido
+quiero queso crema para mi negocio,hacer_pedido
+manda el mix pizzero y la crema para batir,hacer_pedido
+si,confirmar_pedido
+si claro,confirmar_pedido
+orale si,confirmar_pedido
+si va,confirmar_pedido
+si dale,confirmar_pedido
+andale,confirmar_pedido
+si manda,confirmar_pedido
+sip,confirmar_pedido
+ok si,confirmar_pedido
+claro,confirmar_pedido
+eso,confirmar_pedido
+si eso quiero,confirmar_pedido
+orale mandalo,confirmar_pedido
+si esta bien,confirmar_pedido
+claro que si,confirmar_pedido
+no,cancelar_pedido
+no gracias,cancelar_pedido
+nop,cancelar_pedido
+nel,cancelar_pedido
+mejor no todavia,cancelar_pedido
+no mejor espera,cancelar_pedido
+dejalo no importa,cancelar_pedido
+no cancela,cancelar_pedido
+asesor,asesor
+vendedor,asesor
+persona,asesor
+humano,asesor
+hablar con alguien,asesor
+con quien hablo,asesor
+me comunicas con alguien,asesor
+pon un asesor,asesor
+quiero hablar con un vendedor,asesor
+hay alguien,asesor
+me pasas con una persona,asesor
+quiero atencion humana,asesor
+alguien que me atienda,asesor
+quiero muestra del queso pizzero,muestra
+pueden mandarme sus mezclas de pizza para probar,muestra
+muestrenme el gouda y manchego,muestra
+quiero probar la mantequilla anchor,muestra
+manden muestra del mix 70 30,muestra
+puedo recibir muestra del pizzero,muestra
+quiero probar los quesos antes de pedir,muestra
+tienen muestra de cremas,muestra
+si cubren esta zona,cobertura_zona
+llegan a celaya,cobertura_zona
+tienen ruta a leon,cobertura_zona
+entregan en apan hidalgo,cobertura_zona
+llegan hasta tehuacan,cobertura_zona
+cubren puebla,cobertura_zona
+tienen zona en hidalgo,cobertura_zona
+llegan a tula hidalgo,cobertura_zona
+reparten en queretaro capital,cobertura_zona
+tienen servicio para estado de mexico,cobertura_zona
+llegan a san juan del rio,cobertura_zona
+tienen ruta por guanajuato,cobertura_zona
+pueden llegar hasta morelia,cobertura_zona
+menu,ayuda
+opciones,ayuda
+que se puede hacer,ayuda
+como funciona el bot,ayuda
+que,ayuda
+info,ayuda
+que puedo pedir aqui,ayuda
+dame informacion,ayuda
+quiero info de sus productos,ayuda
+informacion por favor,ayuda
+que hago,ayuda
+me explicas,ayuda
+Llegan a Celaya Guanajuato,cobertura_zona
+tienen entregas los jueves,frecuencia_entrega
+cada cuantos dias tienen ruta a leon,frecuencia_entrega
+que dias van a celaya,frecuencia_entrega
+cuando es la ruta para guanajuato,frecuencia_entrega
+tienen ruta fija para queretaro,frecuencia_entrega
+cada cuanto pasan por puebla,frecuencia_entrega
+soy pastelero y ocupo bastante queso crema,consumo_mayor
+tengo restaurante y compro queso semanalmente,consumo_mayor
+soy panaderia y ocupo mantequilla y queso crema,consumo_mayor
+tengo pizzeria y ocupo mucho queso,consumo_mayor
+somos empresa de catering,consumo_mayor
+distribuyo lacteos y me interesa mayoreo,consumo_mayor
+compro para surtir mi tienda de abarrotes,consumo_mayor
+maximo que llegan,cobertura_zona
+hasta donde distribuyen,cobertura_zona
+tienen cobertura nacional,cobertura_zona
+solo queretaro o mas estados,cobertura_zona
+que estados cubren,cobertura_zona
+tienen queso azul,producto_no_disponible
+manejan queso gouda holandés,producto_no_disponible
+tienen requesón,producto_no_disponible
+venden queso oaxaqueno fresco,producto_no_disponible
+manejan queso tipo Philadelphia original,producto_no_disponible
+tienen queso suizo importado,producto_no_disponible
+venden crema agria,producto_no_disponible
+manejan queso cheddar en rebanadas,producto_no_disponible
+tienen doble crema de vaca,producto_no_disponible
+venden crema mexicana,producto_no_disponible
+quisiera hacer un pedido,hacer_pedido
+te encargo producto por favor,hacer_pedido
+me mandas para mañana,hacer_pedido
+ocupo que me surtan,hacer_pedido
+necesitamos producto para el restaurante,hacer_pedido
+apúntame unas cajas de,hacer_pedido
+van a ser tantas piezas de,hacer_pedido
+mándame el pedido de siempre,hacer_pedido
+te paso mi lista de pedido,hacer_pedido
+quisiera encargar,hacer_pedido
+tienen semimaduros,catalogo
+qué marcas de mantequillas manejan,catalogo
+busco opciones de pizzeros,catalogo
+cuáles son los madurados,catalogo
+tienen algo en fresco,catalogo
+qué variedades de cremas hay,catalogo
+me cotizas los semimaduros,precio
+a cómo tienes los frescos,precio
+cuál es el costo del pizzero,precio
+a cuánto están las mantequillas,precio
+pásame los precios de la crema,precio
+kiero pedir,hacer_pedido
+qiero un pedido,hacer_pedido
+kuanto kuesta,precio
+cuanto sale,precio
+precio d los quesos,precio
+tienen catalogo,catalogo
+k productos tienen,catalogo
+ola buenas tardes,saludo
+q tal,saludo
+hola buenos dias quiero hacer un pedido,hacer_pedido
+hola que tal me mandas producto,hacer_pedido
+buenas tardes te encargo queso,hacer_pedido
+hola me pasas tu catalogo,catalogo
+buenas tardes cuanto cuesta el,precio
+si es correcto,confirmar_pedido
+asi esta bien,confirmar_pedido
+sale asi dejalo,confirmar_pedido
+procede,confirmar_pedido
+va que va,confirmar_pedido
+no me equivoque,cancelar_pedido
+espera no,cancelar_pedido
+dejalo asi no mandes nada,cancelar_pedido
+cancela eso,cancelar_pedido
+me equivoque de producto,cancelar_pedido
+tienes un pdf con el catalogo,catalogo_pdf
+no tienes un pdf,catalogo_pdf
+pasame el pdf de los productos,catalogo_pdf
+quiero revisar todo el catalogo en pdf,catalogo_pdf
+mandame el catalogo completo,catalogo_pdf
+tienen archivo pdf,catalogo_pdf
+me puedes mandar el pdf,catalogo_pdf
+mandame el catalogo completo en documento,catalogo_pdf
+tienen archivo pdf de precios,catalogo_pdf
+me puedes mandar el archivo pdf,catalogo_pdf
+descargar catalogo pdf,catalogo_pdf
+cada cuando pasan a surtir,frecuencia_entrega
+dias de reparto en mi zona,frecuencia_entrega
+cuales son sus dias de entrega,frecuencia_entrega
+cada cuantos dias vienen a entregar,frecuencia_entrega
+tienen dias establecidos de ruta,frecuencia_entrega
+para que sirve este queso,info_producto
+cual es la diferencia entre la crema natural y la para batir,info_producto
+como se usa el mix pizzero,info_producto
+que caracteristicas tiene la mantequilla anchor,info_producto
+me das detalles del producto,info_producto
+tienes el catalogo en pdf por favor,catalogo_pdf
+mandame la lista de precios en documento,catalogo_pdf
+ocupo el pdf con todos los codigos y precios,catalogo_pdf
+puedes enviarme un archivo con su menu,catalogo_pdf
+tienes algun documento descargable,catalogo_pdf
+comparteme el catalogo en pdf xfa,catalogo_pdf
+me pasas el pdf por whatsapp,catalogo_pdf
+donde descargo el catalogo completo,catalogo_pdf
+necesito el archivo pdf de la lista,catalogo_pdf
+puedes pasarme el documento en pdf porfa,catalogo_pdf
+comparteme la version pdf del catalogo,catalogo_pdf
+tienes la lista en formato pdf,catalogo_pdf
+mandame el documento pdf con los precios,catalogo_pdf
+ocupo el pdf actualizado de productos,catalogo_pdf
+me pasas el archivo digital en pdf,catalogo_pdf
+tienes alguna promocion este mes,promocion
+hay descuentos por volumen en quesos,promocion
+que ofertas tienen vigentes para panaderias,promocion
+tienen precios especiales por temporada,promocion
+hay algun descuento aplicable en crema para batir,promocion
+ofrecen promociones para clientes nuevos,promocion
+tienen paquetes con descuento en mantequilla,promocion
+hay rebajas si compro mas de 10 cubetas,promocion
+tienen alguna oferta especial hoy,promocion
+busco descuentos o promociones en lacteos,promocion
+hay precios de oferta en el mix pizzero,promocion
+tienen alguna promocion activa en queso crema,promocion
+me aplicas descuento por mayoreo,promocion
+hay promociones por pago de contado,promocion
+tienen ofertas especiales para distribuidores,promocion
+a que temperatura debo guardar el queso crema,conservacion
+cuanto tiempo dura la crema natural en refrigeracion,conservacion
+se puede congelar el queso para pizza,conservacion
+cuales son las normas de almacenamiento de la mantequilla,conservacion
+cuánto aguanta el producto una vez abierto,conservacion
+requiere congelacion o solo refrigeracion,conservacion
+como conservar adecuadamente las cubetas de queso,conservacion
+cual es la vida de anaquel de la crema para batir,conservacion
+se echa a perder rapido si pierde la cadena de frio,conservacion
+a cuantos grados centigrados se mantiene el inventario,conservacion
+tienen instrucciones de manejo y conservacion,conservacion
+como debo almacenar el bloque de mantequilla anchor,conservacion
+cuanto tiempo resiste el queso oaxaca fuera del frio,conservacion
+cual es la temperatura optima de almacenamiento,conservacion
+se pueden apilar las cubetas en la camara fria,conservacion
+muchas gracias por todo nos vemos luego,despedida
+ok era todo te agradesco bye,despedida
+listo por hoy descansa,despedida
+nos estamos hablando despues,despedida
+bueno te dejo que estes bien adios,despedida
+sale gracias buen dia hasta luego,despedida
+por el momento es todo gracias chau,despedida
+"quedamos asi entonces, adios",despedida
+"perfecto ya quedo aclarado, bye",despedida
+"te agradezco la atencion, buenas noches",despedida
+"hablamos la proxima semana, chao",despedida
+"ya me voy, muchas gracias por la ayuda",despedida
+"estamos en contacto, hasta pronto",despedida
+"todo claro por ahora, nos vemos",despedida
+"gracias por la informacion, me retiro",despedida
+hacen entregas a domicilio en queretaro,entrega
+cual es el tiempo de entrega de un pedido,entrega
+tienen servicio de reparto local,entrega
+cuanto se tarda en llegar el pedido a mi negocio,entrega
+hacen envios fuera del estado,entrega
+puedo pasar a recoger mi pedido directamente,entrega
+tienen recoleccion en sucursal o almacen,entrega
+cual es la politica de entregas a tiempo,entrega
+el envio tiene algun costo adicional,entrega
+hacen entregas urgentes el mismo dia,entrega
+como le hacen con el transporte refrigerado,entrega
+llegan hasta mi local comercial,entrega
+ustedes traen el producto o hay que ir por el,entrega
+cual es el horario de reparto de las rutas,entrega
+pueden entregar en sabado o domingo,entrega
+aceptan transferencia electronica,pago_factura
+puedo pagar con tarjeta de credito o debito,pago_factura
+me pueden emitir factura fiscal con uso de cfdi,pago_factura
+manejan credito comercial a 30 dias,pago_factura
+como se realizan los pagos de las facturas,pago_factura
+aceptan pago en efectivo al recibir el producto,pago_factura
+necesito datos bancarios para hacer la transferencia,pago_factura
+cual es su cuenta interbancaria para depósitos,pago_factura
+dan credito a panaderias o restaurantes,pago_factura
+como solicito mi factura electronica,pago_factura
+puedo pagar con cheque o transferencia,pago_factura
+tienen credito disponible para clientes frecuentes,pago_factura
+facturan al momento de hacer la compra,pago_factura
+aceptan pagos por SPEI,pago_factura
+cuales son sus formas y metodos de pago aceptados,pago_factura
+quiero ver lo que llevo en el carrito,ver_pedido
+muestrame mi pedido actual por favor,ver_pedido
+que productos tengo seleccionados en mi orden,ver_pedido
+revisa mi carrito de compras por favor,ver_pedido
+cuanto llevo acumulado en mi pedido,ver_pedido
+enseñame el resumen de mi compra,ver_pedido
+cuales productos he agregado hasta ahora,ver_pedido
+quiero checar mi lista de pedido actual,ver_pedido
+dime que llevo anotado en el pedido,ver_pedido
+puedes desplegar los articulos de mi carrito,ver_pedido
+revisa el estatus de mi orden en curso,ver_pedido
+quiero verificar las cantidades de mi pedido,ver_pedido
+muestrame el detalle y total de mi carrito,ver_pedido
+que tengo guardado en el pedido de hoy,ver_pedido
+dame el reporte de lo que voy pidiendo,ver_pedido
+muchas gracias por la excelente atencion,agradecimiento
+te agradezco mucho la ayuda brindada,agradecimiento
+mil gracias por resolver mis dudas tan rapido,agradecimiento
+"muy amable de tu parte, gracias",agradecimiento
+agradezco mucho tu profesionalismo,agradecimiento
+"excelente servicio, muchas gracias",agradecimiento
+"te pasaste con la ayuda, te lo agradezco",agradecimiento
+muchisimas gracias por el apoyo prestado,agradecimiento
+"que buen servicio al cliente, gracias",agradecimiento
+te agradezco la informacion detallada,agradecimiento
+muchas gracias por conseguirme el producto,agradecimiento
+muy agradecido por la asesoria tecnica,agradecimiento
+te agradezco de antemano toda tu ayuda,agradecimiento
+gracias por la paciencia y el soporte,agradecimiento
+"muy amable, gracias por tus atenciones",agradecimiento

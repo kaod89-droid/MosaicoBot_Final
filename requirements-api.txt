@@ -1,0 +1,10 @@
+# Dependencias de la API Flask (se corre en tu computadora con Python 3.12 o 3.13).
+-r requirements.txt
+flask>=3.0
+waitress>=3.0
+tensorflow>=2.16,<2.23
+psutil>=5.9
+pytest>=8.0
+# Solo para regenerar métricas, gráficas y el documento:
+matplotlib>=3.8
+seaborn>=0.13

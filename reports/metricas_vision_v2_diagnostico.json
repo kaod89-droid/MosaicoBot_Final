@@ -1,0 +1,451 @@
+{
+  "backend": "tflite-fp16",
+  "n_imagenes": 23,
+  "detalle": [
+    {
+      "archivo": "Familia anchor.png",
+      "sku": "Familia anchor",
+      "real": "mantequilla",
+      "pred": "crema",
+      "confianza": 0.6355,
+      "latencia_ms": 197.5,
+      "conjunto": "train",
+      "latencia_keras_ms": 1366.2,
+      "pred_keras": "crema",
+      "conf_keras": 0.6378
+    },
+    {
+      "archivo": "P001_Queso Grana Padano pieza.jpeg",
+      "sku": "P001",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6388,
+      "latencia_ms": 106.4,
+      "conjunto": "train",
+      "latencia_keras_ms": 152.3,
+      "pred_keras": "crema",
+      "conf_keras": 0.6416
+    },
+    {
+      "archivo": "P002_Mantequilla 5 kg Anchor.png",
+      "sku": "P002",
+      "real": "mantequilla",
+      "pred": "crema",
+      "confianza": 0.6858,
+      "latencia_ms": 213.4,
+      "conjunto": "train",
+      "latencia_keras_ms": 286.6,
+      "pred_keras": "crema",
+      "conf_keras": 0.6884
+    },
+    {
+      "archivo": "P003_Mantequilla laminada 1 kg.png",
+      "sku": "P003",
+      "real": "mantequilla",
+      "pred": "crema",
+      "confianza": 0.6069,
+      "latencia_ms": 95.9,
+      "conjunto": "train",
+      "latencia_keras_ms": 121.7,
+      "pred_keras": "crema",
+      "conf_keras": 0.6103
+    },
+    {
+      "archivo": "P005_Crema para batir 1 litro.png",
+      "sku": "P005",
+      "real": "crema",
+      "pred": "crema",
+      "confianza": 0.7014,
+      "latencia_ms": 206.1,
+      "conjunto": "train",
+      "latencia_keras_ms": 227.9,
+      "pred_keras": "crema",
+      "conf_keras": 0.7033
+    },
+    {
+      "archivo": "P006_Queso gouda 10 kg.png",
+      "sku": "P006",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6465,
+      "latencia_ms": 95.3,
+      "conjunto": "val",
+      "latencia_keras_ms": 121.5,
+      "pred_keras": "crema",
+      "conf_keras": 0.6493
+    },
+    {
+      "archivo": "P008_Queso Mascarpone 2.2 kg.png",
+      "sku": "P008",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6314,
+      "latencia_ms": 96.1,
+      "conjunto": "train",
+      "latencia_keras_ms": 120.0,
+      "pred_keras": "crema",
+      "conf_keras": 0.6339
+    },
+    {
+      "archivo": "P009_Queso reggianito 4.5 kg.png",
+      "sku": "P009",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6441,
+      "latencia_ms": 95.3,
+      "conjunto": "val",
+      "latencia_keras_ms": 119.1,
+      "pred_keras": "crema",
+      "conf_keras": 0.6465
+    },
+    {
+      "archivo": "P010_Queso cabra natural 500 gr.jpeg",
+      "sku": "P010",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.7094,
+      "latencia_ms": 107.1,
+      "conjunto": "train",
+      "latencia_keras_ms": 132.9,
+      "pred_keras": "crema",
+      "conf_keras": 0.7113
+    },
+    {
+      "archivo": "P011_Queso provoleta ahumado 1 kg.png",
+      "sku": "P011",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.7135,
+      "latencia_ms": 95.6,
+      "conjunto": "train",
+      "latencia_keras_ms": 109.4,
+      "pred_keras": "crema",
+      "conf_keras": 0.7157
+    },
+    {
+      "archivo": "P013_Queso camembert 260 gr.png",
+      "sku": "P013",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6761,
+      "latencia_ms": 95.3,
+      "conjunto": "val",
+      "latencia_keras_ms": 115.2,
+      "pred_keras": "crema",
+      "conf_keras": 0.6789
+    },
+    {
+      "archivo": "P014_Queso cabra ceniza 500 gr.png",
+      "sku": "P014",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6832,
+      "latencia_ms": 116.5,
+      "conjunto": "val",
+      "latencia_keras_ms": 134.7,
+      "pred_keras": "crema",
+      "conf_keras": 0.6852
+    },
+    {
+      "archivo": "P016_Queso feta 200 gr.png",
+      "sku": "P016",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6282,
+      "latencia_ms": 94.8,
+      "conjunto": "train",
+      "latencia_keras_ms": 118.7,
+      "pred_keras": "crema",
+      "conf_keras": 0.6306
+    },
+    {
+      "archivo": "P019_Mantequilla 1.5 kg.png",
+      "sku": "P019",
+      "real": "mantequilla",
+      "pred": "crema",
+      "confianza": 0.7068,
+      "latencia_ms": 222.9,
+      "conjunto": "train",
+      "latencia_keras_ms": 255.6,
+      "pred_keras": "crema",
+      "conf_keras": 0.709
+    },
+    {
+      "archivo": "P020_Crema para batir 5 kg.png",
+      "sku": "P020",
+      "real": "crema",
+      "pred": "crema",
+      "confianza": 0.6254,
+      "latencia_ms": 217.6,
+      "conjunto": "val",
+      "latencia_keras_ms": 246.9,
+      "pred_keras": "crema",
+      "conf_keras": 0.6279
+    },
+    {
+      "archivo": "P021_Mix 70-30 bolsa 5 kg.png",
+      "sku": "P021",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.7208,
+      "latencia_ms": 231.5,
+      "conjunto": "train",
+      "latencia_keras_ms": 279.0,
+      "pred_keras": "crema",
+      "conf_keras": 0.7226
+    },
+    {
+      "archivo": "P023_Queso parmesano 1 kg.jpeg",
+      "sku": "P023",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6134,
+      "latencia_ms": 90.7,
+      "conjunto": "train",
+      "latencia_keras_ms": 132.4,
+      "pred_keras": "crema",
+      "conf_keras": 0.6166
+    },
+    {
+      "archivo": "P028_Queso de cabra 200 gr.png",
+      "sku": "P028",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6668,
+      "latencia_ms": 95.6,
+      "conjunto": "train",
+      "latencia_keras_ms": 123.6,
+      "pred_keras": "crema",
+      "conf_keras": 0.6693
+    },
+    {
+      "archivo": "P046_Queso de oveja 3 kg.png",
+      "sku": "P046",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.7366,
+      "latencia_ms": 118.2,
+      "conjunto": "train",
+      "latencia_keras_ms": 151.9,
+      "pred_keras": "crema",
+      "conf_keras": 0.7385
+    },
+    {
+      "archivo": "P050_Queso suizo 3.5 kg.jpeg",
+      "sku": "P050",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.6242,
+      "latencia_ms": 107.0,
+      "conjunto": "val",
+      "latencia_keras_ms": 124.3,
+      "pred_keras": "crema",
+      "conf_keras": 0.6274
+    },
+    {
+      "archivo": "P053_Queso gouda 3 kg.png",
+      "sku": "P053",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.7454,
+      "latencia_ms": 95.2,
+      "conjunto": "train",
+      "latencia_keras_ms": 129.8,
+      "pred_keras": "crema",
+      "conf_keras": 0.7475
+    },
+    {
+      "archivo": "P064_Caja Queso Crema 8kg.png",
+      "sku": "P064",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.8023,
+      "latencia_ms": 186.0,
+      "conjunto": "train",
+      "latencia_keras_ms": 232.4,
+      "pred_keras": "crema",
+      "conf_keras": 0.8036
+    },
+    {
+      "archivo": "P082_Mix 6040 Mozzarella Manchego 2.5kg.png",
+      "sku": "P082",
+      "real": "queso",
+      "pred": "crema",
+      "confianza": 0.7583,
+      "latencia_ms": 221.4,
+      "conjunto": "train",
+      "latencia_keras_ms": 300.3,
+      "pred_keras": "crema",
+      "conf_keras": 0.7603
+    }
+  ],
+  "todas": {
+    "n": 23,
+    "accuracy": 0.087,
+    "reporte": {
+      "crema": {
+        "precision": 0.08695652173913043,
+        "recall": 1.0,
+        "f1-score": 0.16,
+        "support": 2.0
+      },
+      "mantequilla": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "queso": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 17.0
+      },
+      "accuracy": 0.08695652173913043,
+      "macro avg": {
+        "precision": 0.028985507246376812,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.05333333333333334,
+        "support": 23.0
+      },
+      "weighted avg": {
+        "precision": 0.007561436672967864,
+        "recall": 0.08695652173913043,
+        "f1-score": 0.01391304347826087,
+        "support": 23.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        17,
+        0,
+        0
+      ]
+    ],
+    "confianza_promedio": 0.6783
+  },
+  "validacion": {
+    "n": 6,
+    "accuracy": 0.1667,
+    "reporte": {
+      "crema": {
+        "precision": 0.16666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.2857142857142857,
+        "support": 1.0
+      },
+      "mantequilla": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "queso": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "accuracy": 0.16666666666666666,
+      "macro avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.09523809523809523,
+        "support": 6.0
+      },
+      "weighted avg": {
+        "precision": 0.027777777777777776,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.047619047619047616,
+        "support": 6.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0
+      ]
+    ],
+    "confianza_promedio": 0.6499
+  },
+  "entrenamiento": {
+    "n": 17,
+    "accuracy": 0.0588,
+    "reporte": {
+      "crema": {
+        "precision": 0.058823529411764705,
+        "recall": 1.0,
+        "f1-score": 0.1111111111111111,
+        "support": 1.0
+      },
+      "mantequilla": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "queso": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "accuracy": 0.058823529411764705,
+      "macro avg": {
+        "precision": 0.0196078431372549,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.037037037037037035,
+        "support": 17.0
+      },
+      "weighted avg": {
+        "precision": 0.0034602076124567475,
+        "recall": 0.058823529411764705,
+        "f1-score": 0.0065359477124183,
+        "support": 17.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0
+      ]
+    ],
+    "confianza_promedio": 0.6883
+  },
+  "coincidencia_tflite_vs_keras": "23/23",
+  "dif_max_confianza": 0.0034,
+  "latencia_media_tflite_ms": 139.2,
+  "latencia_media_keras_ms": 221.8
+}
