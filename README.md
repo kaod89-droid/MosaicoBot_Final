@@ -75,5 +75,3 @@ python pruebas_funcionales.py         # evidencia de pruebas (con la API encendi
 | API | Latencia /predict-image | ~100–130 ms |
 | Pruebas funcionales | Casos que pasan | 18/20 (2 limitaciones documentadas) |
 
-## Uso de IA
-Este proyecto se desarrolló con apoyo de Claude (Anthropic) como asistente de programación y redacción. Las decisiones, la validación y la responsabilidad del resultado son del autor.
