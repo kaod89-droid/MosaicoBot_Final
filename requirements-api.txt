@@ -1,4 +1,4 @@
-# Dependencias de la API Flask (se corre en tu computadora con Python 3.12 o 3.13).
+# Dependencias de la API Flask local (Python 3.12 o 3.13; TensorFlow aún no soporta 3.14).
 -r requirements.txt
 flask>=3.0
 waitress>=3.0

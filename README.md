@@ -11,16 +11,17 @@ Maestría en Inteligencia Artificial · Universidad Tecmilenio · Desarrollo de 
 Autor: Kenny Alejandro Ortega Domínguez.
 
 ## Enlaces
-- App pública (Streamlit Cloud): `PEGA_AQUI_TU_URL`
-- Video de demostración: `PEGA_AQUI_TU_URL`
+- Repositorio: https://github.com/kaod89-droid/MosaicoBot_Final
+- App pública (Streamlit Community Cloud): https://mosaicobotfinal.streamlit.app/
+- Video de demostración: _(enlace pendiente)_
 
 ## Arquitectura
 La app tiene **dos modos**:
 
-- **Modo integrado (el que queda publicado 24/7):** Streamlit Cloud carga el mismo agente
+- **Modo integrado (el que está publicado):** Streamlit Cloud carga el mismo agente
   (`mosaicobot/agente.py`) dentro de la app. La visión corre con **LiteRT** (`ai-edge-litert`),
-  el runtime ligero oficial de TFLite, así que no hace falta TensorFlow completo ni mi computadora.
-  Probado: ~200 MB de RAM y ~80–110 ms por foto.
+  el runtime ligero oficial de TFLite, así que no hace falta TensorFlow completo ni la API local.
+  En pruebas locales: ~200 MB de RAM para el modelo y ~80–110 ms por foto.
 - **Modo API (desarrollo / pruebas locales):** frontend y backend separados; Streamlit le pide todo
   a la API Flask (`api.py`), que puede exponerse con Cloudflare Tunnel.
 
@@ -35,7 +36,7 @@ Cliente ──HTTPS──> Streamlit Cloud (app_streamlit.py)
                  Cloudflare Tunnel (URL *.trycloudflare.com)
                         │
                         ▼
-              API Flask en mi PC (api.py, puerto 5000)
+              API Flask local (api.py, puerto 5000)
                         │
               Agente híbrido (mosaicobot/agente.py)
      ┌──────────┬───────────┼─────────┬───────────┐
@@ -60,7 +61,7 @@ reports/                Métricas (JSON), figuras y capturas
 ```
 
 ## Correr en local (Windows, PowerShell)
-> TensorFlow todavía no tiene versión para Python 3.14: usa **Python 3.12 o 3.13** para la API.
+> TensorFlow todavía no tiene versión para Python 3.14, por eso la API se corre con **Python 3.12 o 3.13**.
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -71,17 +72,14 @@ python -m pytest -q                   # pruebas automáticas
 python pruebas_funcionales.py         # evidencia de pruebas (con la API encendida)
 ```
 
-## Publicar (queda activa sin mi computadora)
-1. Sube los cambios a GitHub (`git add .`, `git commit`, `git push`).
-2. En Streamlit Community Cloud abre la app → **Settings → Secrets** y deja solo:
-   `MOSAICO_MODO = "integrado"` (borra `MOSAICO_API_URL`).
-3. La app se reinstala sola con `requirements.txt` (incluye `ai-edge-litert`). En la barra lateral
-   debe decir **Modo integrado** y `tflite-fp16-v3 (litert)`.
-4. Streamlit Cloud duerme las apps gratuitas tras ~12 horas sin visitas; si eso pasa, al abrirla
-   aparece un botón para despertarla (tarda ~1 minuto).
-
-Opcional, modo API: `cloudflared tunnel --url http://localhost:5000` y en Secrets
-`MOSAICO_API_URL = "https://….trycloudflare.com"` (sin `MOSAICO_MODO`).
+## Despliegue
+- **Streamlit Community Cloud** (Python 3.12) instala `requirements.txt`, que incluye `ai-edge-litert`.
+  En *Secrets* se define `MOSAICO_MODO = "integrado"`, así la app no depende de la API local.
+  La barra lateral muestra **Modo integrado** y el motor de visión `tflite-fp16-v3 (litert)`.
+- **Modo API (opcional):** `cloudflared tunnel --url http://localhost:5000` publica la API local y su URL
+  se define en *Secrets* como `MOSAICO_API_URL` (sin `MOSAICO_MODO`).
+- Limitación conocida: la versión gratuita de Streamlit Cloud suspende la app tras ~12 horas sin
+  visitas; al abrirla se reactiva en alrededor de un minuto.
 
 ## Resultados principales
 | Componente | Métrica | Valor |

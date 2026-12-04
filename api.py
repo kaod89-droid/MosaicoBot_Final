@@ -18,7 +18,7 @@ POST   /feedback            {"session_id", "util": true/false, "comentario"}
 DELETE /session/<id>        borra la memoria de esa conversación (control del usuario)
 GET    /metrics             métricas de monitoreo (latencia, errores, confianza...)
 
-Seguridad básica (lo que comentó la maestra: "toda API es una ventana"):
+Seguridad básica (toda API expuesta es una puerta de entrada):
 - Límite de tamaño de archivo (8 MB) y de caracteres por mensaje.
 - Validación de tipo de imagen.
 - API key opcional en el encabezado X-API-Key (variable MOSAICO_API_KEY).
