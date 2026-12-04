@@ -2,17 +2,24 @@
 """
 Interfaz web de MosaicoBot con Streamlit (Proyecto Final).
 
-La interfaz NO carga TensorFlow: le pide todo a la API Flask (frontend y
-backend separados, Tema 14). Si la API no responde (por ejemplo, la
-computadora con el túnel está apagada), la app entra en "modo respaldo":
-carga solo el modelo de texto (que es ligero) y sigue atendiendo el chat,
-avisando al usuario que el análisis de fotos no está disponible.
+La app tiene dos modos:
+
+1. Modo API (frontend y backend separados, Tema 14): si MOSAICO_API_URL apunta
+   a la API Flask y responde, la interfaz le pide todo a la API.
+2. Modo integrado: si la API no responde (o en Secrets pongo
+   MOSAICO_MODO = "integrado"), la misma app carga el agente completo en su
+   propio proceso: modelo de texto + modelo de visión TFLite con el runtime
+   ligero ai-edge-litert (sin TensorFlow completo). Así la app publicada en
+   Streamlit Community Cloud sigue funcionando con fotos aunque mi computadora
+   esté apagada.
 
 Uso local:
     streamlit run app_streamlit.py
-En Streamlit Community Cloud la URL de la API se pone en Secrets:
-    MOSAICO_API_URL = "https://xxxx.trycloudflare.com"
+En Streamlit Community Cloud (Secrets):
+    MOSAICO_MODO = "integrado"                              # sin depender de mi PC
+    # o bien: MOSAICO_API_URL = "https://xxxx.trycloudflare.com"
 """
+import time
 import os
 import uuid
 
@@ -48,6 +55,7 @@ def _secreto(nombre, defecto=""):
 
 API_URL = str(_secreto("MOSAICO_API_URL", config.API_URL_DEFAULT)).rstrip("/")
 API_KEY = str(_secreto("MOSAICO_API_KEY", ""))
+MODO = str(_secreto("MOSAICO_MODO", "auto")).strip().lower()   # "auto" o "integrado"
 HEADERS = {"X-API-Key": API_KEY} if API_KEY else {}
 TIMEOUT = 25
 
@@ -69,13 +77,32 @@ def estado_api(url: str):
         return None
 
 
-@st.cache_resource(show_spinner="Cargando modelo de texto (modo respaldo)…")
-def agente_local():
-    """Modo respaldo: solo texto, sin TensorFlow."""
+@st.cache_resource(show_spinner="Cargando modelos de texto y visión (modo integrado)…")
+def motor_local():
+    """Modo integrado: el mismo agente que usa la API, pero dentro de Streamlit.
+    Se carga UNA vez por servidor (cache_resource) y lo comparten todos los usuarios;
+    la memoria de cada cliente vive en su propia Sesion (st.session_state)."""
     from mosaicobot.agente import AgenteMosaico
-    from mosaicobot.catalogo import Catalogo
+    from mosaicobot.monitoreo import Monitor
     from mosaicobot.nlp import ClasificadorIntenciones
-    return AgenteMosaico(ClasificadorIntenciones.desde_archivo(), Catalogo())
+    from mosaicobot.vision import ClasificadorVisual
+    monitor = Monitor()
+    vision = ClasificadorVisual()
+    agente = AgenteMosaico(ClasificadorIntenciones.desde_archivo(), catalogo_local(), vision, monitor)
+    monitor.evento("arranque_integrado", version=__version__, vision=vision.backend,
+                   error_vision=vision.error_carga)
+    return agente, vision, monitor
+
+
+def imagen_local(archivo, monitor):
+    """Valida la foto igual que la API. Regresa (imagen PIL o None, mensaje de error o None)."""
+    from mosaicobot.vision import ErrorImagen, validar_y_cargar
+    try:
+        return validar_y_cargar(archivo.getvalue(), archivo.name), None
+    except ErrorImagen as e:
+        monitor.contar("archivos_rechazados")
+        monitor.evento("imagen_rechazada", motivo=str(e))
+        return None, str(e)
 
 
 @st.cache_resource
@@ -108,16 +135,23 @@ def llamar_agente(mensaje: str = "", archivo=None) -> dict:
             return cuerpo
         except (requests.RequestException, ValueError):
             estado_api.clear()
-    # ---- modo respaldo ----
-    if archivo is not None and not mensaje:
-        return {"respuesta": "📷 El análisis de fotos necesita la API, que ahorita no responde. "
-                             "Escríbeme el nombre del producto y te ayudo.", "capa": "respaldo"}
-    r = agente_local().procesar(sesion_local(), mensaje=mensaje)
-    r["modo"] = "respaldo (solo texto)"
+    # ---- modo integrado (sin API) ----
+    agente, _vision, monitor = motor_local()
+    inicio = time.perf_counter()
+    img = None
+    if archivo is not None:
+        img, err = imagen_local(archivo, monitor)
+        if err:
+            monitor.registrar_peticion("local agent", 415, (time.perf_counter() - inicio) * 1000)
+            return {"respuesta": f"⚠️ {err}", "capa": "error"}
+    r = agente.procesar(sesion_local(), mensaje=mensaje, imagen=img)
+    monitor.registrar_peticion("local agent" if img is not None else "local chat", 200,
+                               (time.perf_counter() - inicio) * 1000)
+    r["modo"] = "integrado (agente dentro de Streamlit)"
     return r
 
 
-salud = estado_api(API_URL)
+salud = None if MODO == "integrado" else estado_api(API_URL)
 
 # ---------------------------------------------------------------- encabezado y barra lateral
 st.markdown('<p class="titulo">🧀 MosaicoBot</p>', unsafe_allow_html=True)
@@ -132,11 +166,15 @@ with st.sidebar:
                     unsafe_allow_html=True)
         st.caption(f"Catálogo: {salud.get('productos_catalogo')} productos · "
                    f"uptime {salud.get('uptime_segundos', 0)/60:.0f} min")
+        st.caption(f"API: `{API_URL}`")
     else:
-        st.markdown('<span class="pill warn">Modo respaldo</span>', unsafe_allow_html=True)
-        st.caption("La API no responde. El chat sigue funcionando solo con texto; "
-                   "las fotos se activan cuando la API vuelva.")
-    st.caption(f"API: `{API_URL}`")
+        _ag, _vis, _mon = motor_local()
+        st.markdown('<span class="pill ok">Modo integrado</span>'
+                    f'<span class="pill">{_vis.backend or "sin visión"}</span>',
+                    unsafe_allow_html=True)
+        st.caption(f"Agente, texto y visión corren dentro de esta app · catálogo: "
+                   f"{len(catalogo_local().df)} productos · uptime "
+                   f"{(time.time() - _mon.inicio)/60:.0f} min")
     st.divider()
     st.subheader("Tu conversación")
     st.caption(f"Sesión `{st.session_state.session_id}` · se borra sola tras "
@@ -212,6 +250,11 @@ with tab_chat:
                                                 "util": util, "intencion": r.get("intencion")})
                         except requests.RequestException:
                             pass
+                    else:
+                        _mon = motor_local()[2]
+                        _mon.contar("feedback_positivo" if util else "feedback_negativo")
+                        _mon.evento("feedback", sesion=st.session_state.session_id, util=util,
+                                    intencion=str(r.get("intencion", ""))[:40])
                     st.toast("¡Gracias! Tu opinión ayuda a mejorar el asistente.")
 
     foto = st.file_uploader("Adjuntar foto (opcional)", type=sorted(config.EXTENSIONES_IMAGEN),
@@ -237,9 +280,8 @@ with tab_foto:
     if archivo is not None:
         c1, c2 = st.columns([1, 1.3])
         c1.image(archivo, use_container_width=True)
-        if not salud or not salud.get("modelo_vision"):
-            c2.warning("El modelo de visión está en la API y ahorita no responde.")
-        else:
+        p = None
+        if salud and salud.get("modelo_vision"):
             with st.spinner("Analizando la imagen…"):
                 try:
                     resp = requests.post(f"{API_URL}/predict-image", headers=HEADERS, timeout=TIMEOUT,
@@ -248,21 +290,41 @@ with tab_foto:
                     p = resp.json()
                 except (requests.RequestException, ValueError):
                     p = {"ok": False, "error": "No pude conectar con la API."}
-            if not p.get("ok"):
-                c2.error(p.get("error"))
+        else:
+            _ag, vision_local, mon_local = motor_local()
+            if not vision_local.disponible:
+                p = {"ok": False, "error": vision_local.error_carga or "Modelo de visión no disponible."}
             else:
-                if p["clase"]:
-                    c2.success(f"Parece **{p['clase']}** (confianza {p['confianza']:.0%})")
-                else:
-                    c2.warning(f"No estoy seguro (confianza {p['confianza']:.0%}, umbral "
-                               f"{config.UMBRAL_IMAGEN:.0%}). ¿Me ayudas indicando el tipo?")
-                c2.bar_chart(pd.Series(p["probabilidades"]), height=180)
-                c2.caption(f"Tiempo de inferencia: {p['latencia_ms']} ms · {p['backend']}")
-                if p.get("productos_sugeridos"):
-                    st.markdown("**Productos relacionados en el catálogo**")
-                    st.dataframe(pd.DataFrame(p["productos_sugeridos"])[
-                        ["SKU", "Producto", "Marca", "Unidad", "Precio_MXN"]],
-                        hide_index=True, use_container_width=True)
+                with st.spinner("Analizando la imagen…"):
+                    t0 = time.perf_counter()
+                    img, err = imagen_local(archivo, mon_local)
+                    if err:
+                        p = {"ok": False, "error": err}
+                        mon_local.registrar_peticion("local predict-image", 415,
+                                                     (time.perf_counter() - t0) * 1000)
+                    else:
+                        pred = vision_local.predecir(img)
+                        mon_local.registrar_resultado({"vision": pred})
+                        mon_local.registrar_peticion("local predict-image", 200,
+                                                     (time.perf_counter() - t0) * 1000)
+                        sugeridos = (catalogo_local().por_clase_visual(pred["clase"], 6)
+                                     if pred["clase"] else [])
+                        p = {"ok": True, **pred, "productos_sugeridos": sugeridos}
+        if not p.get("ok"):
+            c2.error(p.get("error"))
+        else:
+            if p["clase"]:
+                c2.success(f"Parece **{p['clase']}** (confianza {p['confianza']:.0%})")
+            else:
+                c2.warning(f"No estoy seguro (confianza {p['confianza']:.0%}, umbral "
+                           f"{config.UMBRAL_IMAGEN:.0%}). ¿Me ayudas indicando el tipo?")
+            c2.bar_chart(pd.Series(p["probabilidades"]), height=180)
+            c2.caption(f"Tiempo de inferencia: {p['latencia_ms']} ms · {p['backend']}")
+            if p.get("productos_sugeridos"):
+                st.markdown("**Productos relacionados en el catálogo**")
+                st.dataframe(pd.DataFrame(p["productos_sugeridos"])[
+                    ["SKU", "Producto", "Marca", "Unidad", "Precio_MXN"]],
+                    hide_index=True, use_container_width=True)
     st.caption("⚠️ El modelo se entrenó con 23 fotos; puede equivocarse, sobre todo con cremas. "
                "Úsalo como apoyo, no como verdad absoluta.")
 
@@ -290,7 +352,7 @@ with tab_cat:
 
 # ---------------------------------------------------------------- pestaña Monitoreo
 with tab_mon:
-    st.write("Métricas en vivo de la API (Tema 14: monitoreo del modelo en producción).")
+    st.write("Métricas en vivo del agente (Tema 14: monitoreo del modelo en producción).")
     if st.button("🔄 Actualizar"):
         estado_api.clear()
     m = None
@@ -299,6 +361,11 @@ with tab_mon:
             m = requests.get(f"{API_URL}/metrics", headers=HEADERS, timeout=8).json()
         except (requests.RequestException, ValueError):
             m = None
+    else:
+        _ag, _vis, _mon = motor_local()
+        m = {"ok": True, **_mon.resumen(), "backend_vision": _vis.backend}
+        st.caption("Modo integrado: las métricas son de este servidor de Streamlit "
+                   "y se reinician cuando la app se reinicia.")
     if not m or not m.get("ok"):
         st.warning("Sin conexión con la API: no hay métricas en vivo.")
     else:
@@ -336,7 +403,9 @@ with tab_info:
 
 **¿Cómo funciona?**
 1. **Interfaz (Streamlit)**: lo que estás viendo.
-2. **API REST (Flask)**: recibe tus mensajes y fotos.
+2. **API REST (Flask)**: recibe tus mensajes y fotos. Si la API no está disponible, la app
+   corre el mismo agente dentro de Streamlit (*modo integrado*), con el modelo de visión
+   TFLite ejecutado por el runtime ligero LiteRT.
 3. **Agente híbrido**: una capa *reactiva* (reglas rápidas: datos sensibles, pedir humano,
    despedidas) y una capa *deliberativa* (memoria de la conversación, decide qué herramienta usar).
 4. **Herramientas**: clasificador de intenciones (TF-IDF + LinearSVC), clasificador visual

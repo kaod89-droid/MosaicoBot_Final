@@ -74,28 +74,58 @@ class ClasificadorVisual:
         self._lock = threading.Lock()
         self._cargar()
 
-    def _cargar(self):
+    @staticmethod
+    def _interprete_tflite():
+        """Busca un intérprete de TFLite, del más ligero al más pesado.
+
+        - ai-edge-litert (LiteRT): runtime oficial de Google, unos 30 MB. Lo uso
+          en Streamlit Community Cloud para correr la visión SIN TensorFlow
+          completo (que pesa cientos de MB y no cabe cómodo en la nube gratuita).
+        - tflite-runtime: el nombre anterior del mismo runtime.
+        - tensorflow: el que ya usaba la API en mi computadora.
+        Regresa (clase Interpreter, nombre) o (None, None).
+        """
         try:
-            import tensorflow as tf  # noqa: F401  (solo existe en el entorno de la API)
+            from ai_edge_litert.interpreter import Interpreter
+            return Interpreter, "litert"
         except ImportError:
-            self.error_carga = "TensorFlow no está instalado en este entorno."
-            return
-        import tensorflow as tf
+            pass
+        try:
+            from tflite_runtime.interpreter import Interpreter
+            return Interpreter, "tflite-runtime"
+        except ImportError:
+            pass
+        try:
+            import tensorflow as tf
+            return tf.lite.Interpreter, "tensorflow"
+        except ImportError:
+            return None, None
+
+    def _cargar(self):
         if config.RUTA_MODELO_VISION_TFLITE.exists():
-            self._interprete = tf.lite.Interpreter(
-                model_path=str(config.RUTA_MODELO_VISION_TFLITE),
-                experimental_delegates=[]
-            )
+            Interprete, nombre = self._interprete_tflite()
+            if Interprete is None:
+                self.error_carga = ("No hay runtime de TFLite instalado "
+                                    "(instala ai-edge-litert o tensorflow).")
+                return
+            self._interprete = Interprete(model_path=str(config.RUTA_MODELO_VISION_TFLITE))
             self._interprete.allocate_tensors()
             self._entrada = self._interprete.get_input_details()[0]["index"]
             self._salida = self._interprete.get_output_details()[0]["index"]
-            self.backend = "tflite-fp16-v3"
-        elif config.RUTA_MODELO_VISION_KERAS.exists():
+            self.backend = ("tflite-fp16-v3" if nombre == "tensorflow"
+                            else f"tflite-fp16-v3 ({nombre})")
+            return
+        if config.RUTA_MODELO_VISION_KERAS.exists():
+            try:
+                import tensorflow as tf
+            except ImportError:
+                self.error_carga = "TensorFlow no está instalado en este entorno."
+                return
             self._modelo = tf.keras.models.load_model(config.RUTA_MODELO_VISION_KERAS)
             self.backend = "keras-v2"
-        else:
-            self.error_carga = ("No encontré el modelo de visión en models/. "
-                                "Revisa models/README.md.")
+            return
+        self.error_carga = ("No encontré el modelo de visión en models/. "
+                            "Revisa models/README.md.")
 
     @property
     def disponible(self) -> bool:

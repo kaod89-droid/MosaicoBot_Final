@@ -1,5 +1,6 @@
 # Dependencias de la INTERFAZ (Streamlit Community Cloud las instala desde aquí).
-# No incluye TensorFlow a propósito: la visión corre en la API (requirements-api.txt).
+# No incluye TensorFlow completo: en la nube la visión corre con ai-edge-litert
+# (LiteRT, el runtime ligero oficial de TFLite) dentro de la misma app ("modo integrado").
 # scikit-learn va fijo porque el modelo .joblib se guardó con esta versión.
 streamlit>=1.40
 requests>=2.31
@@ -11,3 +12,5 @@ nltk>=3.8
 thefuzz>=0.22
 fpdf2>=2.7
 pillow>=10.0
+ai-edge-litert>=1.2
+psutil>=5.9
